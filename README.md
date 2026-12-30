@@ -1,6 +1,6 @@
 # s3-hosting-visual
 
-Animated guide to S3 static website hosting with object ACLs and no bucket policy. #Buildwithvinit
+Animated guide to S3 static website hosting with object ACLs and no bucket policy. #BuildwithVishnu
 
 > Learning only. In production, keep ACLs disabled and use CloudFront with Origin Access Control. Never put secrets in a public bucket.
 
