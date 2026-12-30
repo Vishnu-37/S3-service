@@ -1,0 +1,17 @@
+:root{--bg:#081226;--card:#101e3a;--ink:#eef3ff;--aws:#4c8dff;--s3:#27c7b8;--gold:#ffc247;--ok:#46d17b;--bad:#ff6470}
+[data-theme=light]{--bg:#f3f7ff;--card:#fff;--ink:#0e1b36;--aws:#1c5fd4;--s3:#087f75;--gold:#976500;--ok:#137a3e;--bad:#c22535}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
+header{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 20px}h1{margin:0;font-size:1.5rem;flex:1}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--aws);border-radius:8px;padding:8px 12px;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);gap:16px;padding:0 20px 20px}
+nav{display:grid;gap:6px}nav button{text-align:left}nav small{display:block;opacity:.75}nav [aria-current=step]{background:var(--aws);color:#fff}
+.controls{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.stage{overflow-x:auto;border:1px solid var(--aws);border-radius:14px}svg{display:block;width:100%;min-width:800px}
+article{background:var(--card);border-radius:14px;padding:4px 20px 14px;margin-top:14px}h3{margin:10px 0 0;font-size:1rem;color:var(--s3)}p{margin:4px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:10px;border-radius:8px}
+text{fill:var(--ink);font-size:16px;text-anchor:middle}.big{font-size:19px;font-weight:800}.dot{fill:var(--aws);opacity:.25}
+.box{fill:var(--card);stroke:var(--aws);stroke-width:2}.s3{stroke:var(--s3);stroke-width:4}.bad{stroke:var(--bad)}.ok{stroke:var(--ok)}
+.path{fill:none;stroke:var(--aws);stroke-width:2;stroke-dasharray:7 7}.req{stroke:var(--gold)}
+.hidden{display:none}.new{animation:in 1.2s ease}@keyframes in{from{opacity:0;filter:drop-shadow(0 0 14px var(--gold))}}
+@media(max-width:800px){.app{grid-template-columns:minmax(0,1fr)}nav{display:flex;overflow-x:auto}nav button{flex:0 0 190px}}
+@media(prefers-reduced-motion:reduce){.new{animation:none}}
